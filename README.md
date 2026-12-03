@@ -24,7 +24,7 @@ submission
 └── url.txt
 ```
 
-## Setup Environment - Anaconda
+## Click Link Project
 ```
 conda create --name main-ds python=3.11
 conda activate main-ds
