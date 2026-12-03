@@ -25,4 +25,4 @@ submission
 ```
 
 ## Click Link Project
-[(*Run All*).](https://ecommerce-data-analysis-dikaisa.streamlit.app/)
+[(*Link Project Disini*).](https://ecommerce-data-analysis-dikaisa.streamlit.app/)
